@@ -1,6 +1,6 @@
 cask "calendrop" do
-  version "0.7.0"
-  sha256 "af49cdbd85bc15be1e33d6f57c8eb015c11aa8a122cece01b9323760b4141d5f"
+  version "0.7.1"
+  sha256 "94a8ef5befa3f04a1ce2108a1f2f9a2437fa072cd0d0eecefafe9334397ac33e"
 
   url "https://github.com/calendrop-app/Calendrop/releases/download/v#{version}/Calendrop-#{version}-macos-arm64.zip"
   name "Calendrop"
